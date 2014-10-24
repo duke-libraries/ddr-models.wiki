@@ -15,11 +15,11 @@
 
 ## Component
 
-Subject    | Predicate | Object |
------------|-----------|--------|
-Component  | http://projecthydra.org/ns/relations#isGovernedBy | Collection |
-Component  | info:fedora/fedora-system:def/relations-external#isPartOf | Item |
-Component  | http://www.loc.gov/mix/v20/externalTarget#hasExternalTarget | Target |
+| Predicate | Object |
+|-----------|--------|
+| http://projecthydra.org/ns/relations#isGovernedBy | Collection |
+| info:fedora/fedora-system:def/relations-external#isPartOf | Item |
+| http://www.loc.gov/mix/v20/externalTarget#hasExternalTarget | Target |
 
 ## Attachment
 

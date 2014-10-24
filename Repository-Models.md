@@ -33,4 +33,4 @@
 | Predicate | Object |
 |-----------|--------|
 | http://projecthydra.org/ns/relations#isGovernedBy | Collection |
-| http://www.loc.gov/mix/v20/externalTarget#isExternalTargetFor | Collection |
+| http://www.loc.gov/mix/v20/externalTarget#isExternalTargetFor | Collection, Component |

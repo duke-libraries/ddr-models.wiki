@@ -1,17 +1,17 @@
 ## Collection
 
-Subject    | Predicate | Object |
------------|-----------|--------|
-Collection | info:fedora/fedora-system:def/relations-external#hasCollectionMember | Item |
-Collection | http://www.loc.gov/mix/v20/externalTarget#hasExternalTarget | Target |
+| Predicate | Object |
+|-----------|--------|
+| info:fedora/fedora-system:def/relations-external#hasCollectionMember | Item |
+| http://www.loc.gov/mix/v20/externalTarget#hasExternalTarget | Target |
 
 ## Item
 
-Subject | Predicate | Object |
---------|-----------|--------|
-Item    | info:fedora/fedora-system:def/relations-external#isMemberOfCollection | Collection |
-Item    | http://projecthydra.org/ns/relations#isGovernedBy | Collection |
-Item    | info:fedora/fedora-system:def/relations-external#hasPart | Component |
+| Predicate | Object |
+|-----------|--------|
+| info:fedora/fedora-system:def/relations-external#isMemberOfCollection | Collection |
+| http://projecthydra.org/ns/relations#isGovernedBy | Collection |
+| info:fedora/fedora-system:def/relations-external#hasPart | Component |
 
 ## Component
 
@@ -23,14 +23,14 @@ Component  | http://www.loc.gov/mix/v20/externalTarget#hasExternalTarget | Targe
 
 ## Attachment
 
-Subject    | Predicate | Object |
------------|-----------|--------|
-Attachment | http://projecthydra.org/ns/relations#isAttachedTo | Collection |
-Attachment | http://projecthydra.org/ns/relations#isGovernedBy | Collection |
+| Predicate | Object |
+|-----------|--------|
+| http://projecthydra.org/ns/relations#isAttachedTo | Collection |
+| http://projecthydra.org/ns/relations#isGovernedBy | Collection |
 
 ## Target
 
-Subject | Predicate | Object |
---------|-----------|--------|
-Target  | http://projecthydra.org/ns/relations#isGovernedBy | Collection |
-Target  | http://www.loc.gov/mix/v20/externalTarget#isExternalTargetFor | Collection |
+| Predicate | Object |
+|-----------|--------|
+| http://projecthydra.org/ns/relations#isGovernedBy | Collection |
+| http://www.loc.gov/mix/v20/externalTarget#isExternalTargetFor | Collection |

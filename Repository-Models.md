@@ -1,23 +1,36 @@
 ## Collection
 
-Relations:
-- info:fedora/fedora-system:def/relations-external#hasCollectionMember (1..n) Item
-- http://projecthydra.org/ns/relations#isAttachedTo (1..n) Attachment
-- http://www.loc.gov/mix/v20/externalTarget#hasExternalTarget (1..n) Target
+Subject    | Predicate | Object |
+-----------|-----------|--------|
+Collection | info:fedora/fedora-system:def/relations-external#hasCollectionMember | Item |
+Collection | http://www.loc.gov/mix/v20/externalTarget#hasExternalTarget | Target |
 
 ## Item
 
-Relations:
-
-- info:fedora/fedora-system:def/relations-external#isMemberOfCollection (n..1) Collection
-- info:fedora/fedora-system:def/relations-external#hasPart (1..n) Component
+Subject | Predicate | Object |
+--------|-----------|--------|
+Item    | info:fedora/fedora-system:def/relations-external#isMemberOfCollection | Collection |
+Item    | http://projecthydra.org/ns/relations#isGovernedBy | Collection |
+Item    | info:fedora/fedora-system:def/relations-external#hasPart | Component |
 
 ## Component
 
-Relations:
-
-- info:fedora/fedora-system:def/relations-external#isPartOf (n..1) Item
+Subject    | Predicate | Object |
+-----------|-----------|--------|
+Component  | http://projecthydra.org/ns/relations#isGovernedBy | Collection |
+Component  | info:fedora/fedora-system:def/relations-external#isPartOf | Item |
+Component  | http://www.loc.gov/mix/v20/externalTarget#hasExternalTarget | Target |
 
 ## Attachment
 
+Subject    | Predicate | Object |
+-----------|-----------|--------|
+Attachment | http://projecthydra.org/ns/relations#isAttachedTo | Collection |
+Attachment | http://projecthydra.org/ns/relations#isGovernedBy | Collection |
+
 ## Target
+
+Subject | Predicate | Object |
+--------|-----------|--------|
+Target  | http://projecthydra.org/ns/relations#isGovernedBy | Collection |
+Target  | http://www.loc.gov/mix/v20/externalTarget#isExternalTargetFor | Collection |

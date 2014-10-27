@@ -1,35 +1,41 @@
+**Namespaces**
+
+```
+target: http://www.loc.gov/mix/v20/externalTarget# 
+hydra:  http://projecthydra.org/ns/relations#
+fedora: info:fedora/fedora-system:def/relations-external#
+```
+
 ## Collection
 
-| Predicate | Object |
-|-----------|--------|
-| info:fedora/fedora-system:def/relations-external#hasCollectionMember | Item |
-| http://www.loc.gov/mix/v20/externalTarget#hasExternalTarget | GenericFile (Changed in 2.0) |
+fedora:hasCollectionMember Item
+target:hasExternalTarget   GenericFile
 
 ## Item
 
-| Predicate | Object |
-|-----------|--------|
-| http://projecthydra.org/ns/relations#isGovernedBy | Collection |
-| info:fedora/fedora-system:def/relations-external#isMemberOfCollection | Collection |
-| info:fedora/fedora-system:def/relations-external#hasPart | Component |
-| (New in 2.0) hasRepresentation | GenericFile |
+```
+hydra:isGovernedBy          Collection
+fedora:isMemberOfCollection Collection
+fedora:hasPart              Component
+hasRepresentation           GenericFile (new in 2.0)
+```
 
 ## Component
 
-| Predicate | Object |
-|-----------|--------|
-| http://projecthydra.org/ns/relations#isGovernedBy | Collection |
-| info:fedora/fedora-system:def/relations-external#isPartOf | Item |
-| (New in 2.0) hasRepresentation | GenericFile |
+```
+hydra:isGovernedBy Collection 
+fedora:isPartOf    Item
+hasRepresentation  GenericFile (new in 2.0) 
+```
 
 ## GenericFile
 
 New in Version 2.0. Subsumes version 1.0 models Attachment and Target.
 
-| Predicate | Object |
-|-----------|--------|
-| http://projecthydra.org/ns/relations#isGovernedBy | Collection |
-| http://www.loc.gov/mix/v20/externalTarget#hasExternalTarget | GenericFile |
-| http://www.loc.gov/mix/v20/externalTarget#isExternalTargetFor | GenericFile, Collection |
-| http://projecthydra.org/ns/relations#isAttachedTo | Collection[, Item, Component, GenericFile?] |
-| isRepresentationFor | Item, Component |
+```
+hydra:isGovernedBy         Collection
+target:hasExternalTarget   GenericFile
+target:isExternalTargetFor GenericFile, Collection
+hydra:isAttachedTo         Collection[, Item, Component, GenericFile?]
+isRepresentationFor        Item, Component
+```

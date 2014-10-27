@@ -8,8 +8,10 @@ fedora: info:fedora/fedora-system:def/relations-external#
 
 ## Collection
 
+```
 fedora:hasCollectionMember Item
-target:hasExternalTarget   GenericFile
+target:hasExternalTarget   GenericFile (changed in 2.0)
+```
 
 ## Item
 

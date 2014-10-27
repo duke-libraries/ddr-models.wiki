@@ -4,7 +4,7 @@
 target: http://www.loc.gov/mix/v20/externalTarget# 
 hydra:  http://projecthydra.org/ns/relations#
 fedora: info:fedora/fedora-system:def/relations-external#
-ddr:    http://repository.lib.duke.edu/vocab/relations#
+ddr:    http://repository.lib.duke.edu/vocab/relations# (new in 2.0)
 ```
 
 ## Collection

@@ -30,12 +30,12 @@ hasRepresentation  GenericFile (new in 2.0)
 
 ## GenericFile
 
-New in Version 2.0. Subsumes version 1.0 models Attachment and Target.
+**New in Version 2.0.** Subsumes version 1.0 models `Attachment` and `Target`.
 
 ```
 hydra:isGovernedBy         Collection
 target:hasExternalTarget   GenericFile
 target:isExternalTargetFor GenericFile, Collection
 hydra:isAttachedTo         Collection[, Item, Component, GenericFile?]
-isRepresentationFor        Item, Component
+[isRepresentationFor       Item, Component]
 ```

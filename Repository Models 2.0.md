@@ -40,5 +40,4 @@ hydra:isGovernedBy         Collection
 target:hasExternalTarget   GenericFile
 target:isExternalTargetFor GenericFile, Collection
 hydra:isAttachedTo         Collection[, Item, Component, GenericFile?]
-[ddr:isRepresentationFor   Item, Component]
 ```

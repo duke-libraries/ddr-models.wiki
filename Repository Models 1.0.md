@@ -1,6 +1,6 @@
 ## Collection
 
-A conceptual and administrative entity containing a set of items.  Also provides default permissions (Hydra admin policy) for objects associated with the collection via an `isGovernedBy` relation.
+A conceptual and administrative entity containing a set of items.  Provides default permissions (Hydra admin policy) for objects associated with the collection via an `isGovernedBy` relation.
 
 | Predicate | Object |
 |-----------|--------|

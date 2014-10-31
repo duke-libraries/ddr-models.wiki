@@ -9,7 +9,9 @@ A conceptual and administrative entity containing a set of items.  Also provides
 
 ## Item
 
-A member of a collection - i.e., a "work" (e.g., photograph, book, article, sound recording, video, etc.)
+A member of a collection - i.e., a "work" - the principal describable resource (has rich descriptive metadata).
+
+Examples: photograph, book, article, sound recording, video, etc.
 
 | Predicate | Object |
 |-----------|--------|
@@ -19,7 +21,9 @@ A member of a collection - i.e., a "work" (e.g., photograph, book, article, soun
 
 ## Component
 
-A part of an item - e.g., a page, track, etc.
+A part of an item; the principal content-bearing repository resource.
+
+Examples: Page of a book, track of a recording, etc.
 
 | Predicate | Object |
 |-----------|--------|
@@ -29,7 +33,9 @@ A part of an item - e.g., a page, track, etc.
 
 ## Attachment
 
-A miscellaneous asset associated with a collection - e.g., collection digitization QC information.
+A miscellaneous content-bearing resource associated with a collection.
+
+Example: A collection digitization QC information spreadsheet.
 
 | Predicate | Object |
 |-----------|--------|

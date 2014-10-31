@@ -1,11 +1,15 @@
 ## Collection
 
+A conceptual and administrative entity associated with a set of items.
+
 | Predicate | Object |
 |-----------|--------|
 | info:fedora/fedora-system:def/relations-external#hasCollectionMember | Item |
 | http://www.loc.gov/mix/v20/externalTarget#hasExternalTarget | Target |
 
 ## Item
+
+A member of a collection - i.e., a "work" (e.g., photograph, book, article, sound recording, video, etc.)
 
 | Predicate | Object |
 |-----------|--------|
@@ -15,6 +19,8 @@
 
 ## Component
 
+A part of an item - e.g., a page, track, etc.
+
 | Predicate | Object |
 |-----------|--------|
 | http://projecthydra.org/ns/relations#isGovernedBy | Collection |
@@ -23,12 +29,16 @@
 
 ## Attachment
 
+A miscellaneous asset associated with a collection - e.g., collection digitization QC information.
+
 | Predicate | Object |
 |-----------|--------|
 | http://projecthydra.org/ns/relations#isAttachedTo | Collection |
 | http://projecthydra.org/ns/relations#isGovernedBy | Collection |
 
 ## Target
+
+A digital scanner calibration artifact - see http://www.loc.gov/standards/mix/ and NISO Z39.87.
 
 | Predicate | Object |
 |-----------|--------|

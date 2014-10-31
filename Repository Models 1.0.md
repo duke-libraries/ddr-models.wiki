@@ -44,7 +44,9 @@ Example: A collection digitization QC information spreadsheet.
 
 ## Target
 
-A digital scanner calibration artifact - see http://www.loc.gov/standards/mix/ and NISO Z39.87.
+A digital scanner calibration artifact.
+
+See http://www.loc.gov/standards/mix/ and NISO Z39.87.
 
 | Predicate | Object |
 |-----------|--------|

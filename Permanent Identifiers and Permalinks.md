@@ -50,6 +50,13 @@ Specific metadata elements will be set as follows:
   - set according to major content type  if possible -- e.g., "StillImage" for "image/*", etc.
   - otherwise, leave unset
 
+**datacite.resourcetype**
+
+EZID [recommends](http://ezid.cdlib.org/doc/apidoc.html#metadata-requirements-mapping) setting "datacite.resourcetype" regardless of the metadata profile used.
+
+- Map value set for "dc.type" above to datacite term - see http://ezid.cdlib.org/doc/apidoc.html#profile-datacite
+- Leave unset if "dc.type" is unset.
+
 **dc.title**
 
 Set to first value of `dcterms:title` if present.

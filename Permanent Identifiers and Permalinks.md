@@ -70,4 +70,4 @@ Set to first value of `dcterms:creator` if present.
 
 Permalinks for all repository objects will be constructed as a concatenation of the base URL `http://id.library.duke.edu/` and the permanent id -- e.g., `http://id.library.duke.edu/ark:/99999/fk40v8m851`.
 
-Permalinks resolution will be managed by forwarding the request from `http://id.library.duke.edu` to `http://n2t.net` (N2T).  N2T will forward the request to the EZID target.
+Permalink resolution will be managed by forwarding the request from `http://id.library.duke.edu` to `http://n2t.net` (N2T).  N2T will forward the request to the EZID target.

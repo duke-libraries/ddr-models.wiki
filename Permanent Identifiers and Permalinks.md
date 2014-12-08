@@ -40,9 +40,11 @@ Specific metadata elements will be set as follows:
 - Item 
   - set to first value of `dcterms:type` if present;
   - set to type of Component, if only one Component;
+  - otherwise, leave unset
 - Component, Attachment, Target
   - set to first value of `dcterms:type` if present;
   - set according to major content type  if possible -- e.g., "StillImage" for "image/*", etc.
+  - otherwise, leave unset
 
 **dc.title**
 

@@ -28,6 +28,10 @@ NOTE: Objects which do not have their own EZID identifiers resolve according to 
 
 The default status set by EZID is "public" -- see http://ezid.cdlib.org/doc/apidoc.html#identifier-status.
 
+### Harvesting
+
+By default EZID identifiers are "harvestable" by indexers.
+
 ### Profile
 
 The metadata profile for each record will be set to "dc" -- see http://ezid.cdlib.org/doc/apidoc.html#profile-dc.

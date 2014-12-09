@@ -11,8 +11,6 @@ Examples:
 
 [premis:hasOriginalName](http://id.loc.gov/ontologies/premis.html#hasOriginalName)
 
-```
-premis:hasIdentifier
-  premis:hasIdentifierType
-  premis:hasIdentifierValue
-```
+[premis:hasIdentifier](http://id.loc.gov/ontologies/premis.html#Identifier)
+- [premis:hasIdentifierType](http://id.loc.gov/ontologies/premis.html#hasIdentifierType)
+- [premis:hasIdentifierValue](http://id.loc.gov/ontologies/premis.html#hasIdentifierValue)

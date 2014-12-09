@@ -1,6 +1,6 @@
 ## Purpose 
 
-To record ad hoc "properties" of the digital object.
+To record preservation metadata for the digital object.
 
 Examples: 
 

@@ -18,13 +18,13 @@ The default status set by EZID is "public" -- see http://ezid.cdlib.org/doc/apid
 
 ### Harvesting
 
-By default EZID identifiers are "harvestable" by indexers.
+By default EZID identifiers are "harvestable" by indexers ("_export" metadata element set to "yes")
 
-### Profile
+### Metadata Profile
 
-The metadata profile for each record will be set to "dc" -- see http://ezid.cdlib.org/doc/apidoc.html#profile-dc.
+The [metadata profile](http://ezid.cdlib.org/doc/apidoc.html#metadata-profiles) for each record will be set to "dc" (http://ezid.cdlib.org/doc/apidoc.html#profile-dc).
 
-Specific metadata elements will be set as follows:
+Specific "dc" profile elements will be set as follows:
 
 **dc.type**
 
@@ -60,6 +60,10 @@ Set to first value of `dcterms:publisher` if present.
 **dc.creator**
 
 Set to first value of `dcterms:creator` if present.
+
+**dc.identifier** (not included in the EZID "dc" profile)
+
+Set to `internal_uri` -- e.g., `info:fedora/duke:1` for object having PID `duke:1`.
 
 ## Permalinks
 

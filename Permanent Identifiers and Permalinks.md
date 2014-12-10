@@ -38,13 +38,6 @@ Specific "dc" profile elements will be set as follows:
   - set according to major content type  if possible -- e.g., "StillImage" for "image/*", etc.
   - otherwise, leave unset
 
-**datacite.resourcetype**
-
-[EZID recommends](http://ezid.cdlib.org/doc/apidoc.html#metadata-requirements-mapping) setting "datacite.resourcetype" regardless of the metadata profile used.
-
-- Map value set for "dc.type" above to datacite term - see http://ezid.cdlib.org/doc/apidoc.html#profile-datacite
-- Leave unset if "dc.type" is unset.
-
 **dc.title**
 
 Set to first value of `dcterms:title` if present.
@@ -60,6 +53,15 @@ Set to first value of `dcterms:publisher` if present.
 **dc.creator**
 
 Set to first value of `dcterms:creator` if present.
+
+### Other Metadata Elements
+
+**datacite.resourcetype**
+
+[EZID recommends](http://ezid.cdlib.org/doc/apidoc.html#metadata-requirements-mapping) setting "datacite.resourcetype" regardless of the metadata profile used.
+
+- Map value set for "dc.type" above to datacite term - see http://ezid.cdlib.org/doc/apidoc.html#profile-datacite
+- Leave unset if "dc.type" is unset.
 
 **dc.identifier** (not included in the EZID "dc" profile)
 

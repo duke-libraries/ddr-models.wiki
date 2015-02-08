@@ -1,0 +1,3 @@
+REST
+
+- /rest/:pid/reindex

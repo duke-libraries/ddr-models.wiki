@@ -1,7 +1,7 @@
-| Role | Description / Responsibilities | Rights / Abilities |
-|------|--------------------------------|--------------------|
-| Owner | The person(s) ultimately responsible for the object - principally a Collection | |
-| Curator | The person(s) entrusted with the management of the object - principally a Collection | |
-| Editor | | |
-| Contributor | | |
-| Downloader | | |
+| Role | Description / Responsibilities | Scope | Rights / Abilities |
+|------|--------------------------------|-------|--------------------|
+| Owner | Ultimately responsible for the object | Collection | |
+| Curator | Entrusted with the management of the object | Collection | |
+| Editor | Entrusted with the content and metadata of the object | Object | |
+| Contributor | | Collection | |
+| Downloader | | Object | |

@@ -2,7 +2,8 @@
 |------|--------------------------------|-------|--------------------|
 | Owner | Ultimately responsible for a collection | Collection | Includes Curator rights |
 | Curator | Entrusted with the management of a collection | Collection | Include Editor rights, plus can set access controls (roles) |
-| Editor | Entrusted with the content and metadata of an object | Object | Include Downloader rights, plus can edit metadata and content |
+| Editor | Entrusted with the content and metadata of an object | Object | Include Downloader and Metadata Editor  rights, plus can edit content |
+| Metadata Editor | Entrusted with the metadata of an object | Object | Can edit metadata |
 | Contributor | Entrusted with adding objects to a collection | Collection | Can add children to Collection |
 | Downloader | Permitted to download the content of an object | Object | Includes Viewer rights, plus can download the "original file" (i.e., the "content" datastream) |
 | Viewer | Permitted to view (but not download) an object | Object | Can read metadata and download content derivatives |

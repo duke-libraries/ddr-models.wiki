@@ -1,6 +1,6 @@
 | Role | Description / Responsibilities | Scope | Rights / Abilities |
 |------|--------------------------------|-------|--------------------|
-| Owner | Ultimately responsible for a collection | Collection | |
+| Owner | Ultimately responsible for a collection | Collection | Includes Curator rights |
 | Curator | Entrusted with the management of a collection | Collection | Include Editor rights, plus can set access controls |
 | Editor | Entrusted with the content and metadata of an object | Object | Can edit metadata and content |
 | Contributor | Entrusted with adding objects to a collection | Collection | Can add children to Collection |

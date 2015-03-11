@@ -8,4 +8,10 @@
 | Curator | Includes Editor rights, plus can set access controls (roles) |
 | Owner | Includes Curator rights |
 
-* TODO - write note
+* For example, an Item is subsidiary to a Collection, a Component is subsidiary to an Item, etc.
+
+## Notes
+
+- The Curator role is granted to a Collection creator.  The privilege to create a Collection is not controlled by a role, but by membership in a Grouper group.
+
+- A Contributor is granted the Metadata Editor role on contributed objects.

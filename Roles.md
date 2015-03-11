@@ -13,3 +13,12 @@
 - The Curator role is granted to a Collection creator.  The privilege to create a Collection is not controlled by a role, but by membership in a Grouper group.
 
 - The Editor role is granted to an object (non-Collection) creator.
+
+## Collection Role Scope
+
+**Experimental**
+
+On a Collection object, a role can be scoped:
+
+- To the Collection object only (scope: object)
+- To the objects governed by the Collection (scope: governed)

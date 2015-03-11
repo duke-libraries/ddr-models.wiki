@@ -12,4 +12,4 @@
 
 - The Curator role is granted to a Collection creator.  The privilege to create a Collection is not controlled by a role, but by membership in a Grouper group.
 
-- A Contributor is granted the Metadata Editor role on contributed objects.
+- The Editor role is granted to an object (non-Collection) creator.

@@ -12,13 +12,11 @@
 
 - The **Curator** role is granted to a Collection creator.  The privilege to create a Collection is not controlled by a role, but by membership in a Grouper group.
 
-- The **Editor** role is granted to an object (non-Collection) creator.
+- The **Editor** role is granted to an object creator, excepting Collection objects (above).
 
-## Collection Role Scope
+## Scopes
 
-*Experimental*
+A role has a scope:
 
-On a Collection object, a role can be scoped:
-
-- To the Collection object only (scope: object)
-- To the objects governed by the Collection (scope: governed)
+- To the object only (scope: resource). This is default scope when a role is granted.
+- To the objects governed by the object (scope: policy).  This scope currently is only available for a Collection, since it is the only object type which can have a governing relationship to other repository objects.

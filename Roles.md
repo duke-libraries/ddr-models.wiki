@@ -20,3 +20,15 @@ A role has a scope:
 
 - To the object only (scope: resource). This is default scope when a role is granted.
 - To the objects governed by the object (scope: policy).  This scope currently is only available for a Collection, since it is the only object type which can have a governing relationship to other repository objects.
+
+## Permissions
+
+| Role | Permissions |
+|------|--------|
+| Viewer | read |
+| Downloader | read, download |
+| Contributor | read, add_children |
+| Metadata Editor | read, edit |
+| Editor | read, download, edit, upload, add_children, arrange |
+| Curator | read, download, edit, upload, add_children, arrange, control |
+| Owner | read, download, edit, upload, add_children, arrange, control |

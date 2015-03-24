@@ -26,9 +26,9 @@ A role has a scope:
 | Role | Permissions |
 |------|--------|
 | Viewer | read |
-| Downloader | read, download |
-| Contributor | read, add_children |
-| Metadata Editor | read, edit |
-| Editor | read, download, edit, upload, add_children, arrange |
-| Curator | read, download, edit, upload, add_children, arrange, control |
-| Owner | read, download, edit, upload, add_children, arrange, control |
+| Downloader | download (+ read) |
+| Contributor | add_children (+ read) |
+| Metadata Editor | edit (+ read) |
+| Editor | upload, arrange (+ read, download, add_children, edit) |
+| Curator | control (+ read, download, add_children, edit, upload, arrange) |
+| Owner | - (+ control, read, download, add_children, edit, upload, arrange) |

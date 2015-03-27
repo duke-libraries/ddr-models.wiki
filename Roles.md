@@ -1,4 +1,14 @@
-| Role | Rights |
+## Why?
+
+Hydra permissions, which are essentially read/write, seem to follow a file-system paradigm. Digital objects, however, are not monads like files, but are fundamentally composite assets.  Also, file system permissions are easy and efficient to change at scale; digital repository objects (at least as we know them in Fedora/Hydra) are not.
+
+However, even if efficiency were not an issue, "permissions" do not really reflect how a repository user (i.e., staff member) interacts with the system -- which is to say -- in a "role".  For example, as "curator", "contributor", etc.
+
+Furthermore, creating a separation between roles (granted to users and groups) and permissions or privileges (conveyed by those roles) allows for changes in *policy* to occur without changing repository *data*, which seems like a good thing in general.
+
+## The Roles
+
+| Role | Rights (non-normative) |
 |------|--------|
 | Viewer | Can read metadata and download derivative files |
 | Downloader | Includes Viewer rights, plus can download the original file ("content" datastream) of a Component, Target or Attachment |
@@ -18,8 +28,8 @@
 
 A role has a scope:
 
-- To the object only (scope: resource). This is default scope when a role is granted.
-- To the objects governed by the object (scope: policy).  This scope currently is only available for a Collection, since it is the only object type which can have a governing relationship to other repository objects.
+- To the object only (scope: `:resource`). This is default scope when a role is granted.
+- To the objects governed by the object (scope: `:policy`).  This scope currently is only available for a Collection, since it is the only object type which can have a governing relationship to other repository objects.
 
 ## Permissions
 
@@ -30,5 +40,5 @@ A role has a scope:
 | Contributor | add_children (+ read) |
 | Metadata Editor | edit (+ read) |
 | Editor | upload, arrange (+ read, download, add_children, edit) |
-| Curator | control (+ read, download, add_children, edit, upload, arrange) |
-| Owner | - (+ control, read, download, add_children, edit, upload, arrange) |
+| Curator | grant (+ read, download, add_children, edit, upload, arrange) |
+| Owner | - (+ grant, read, download, add_children, edit, upload, arrange) |

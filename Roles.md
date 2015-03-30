@@ -9,7 +9,7 @@ Furthermore, creating a separation between roles (granted to users and groups) a
 ## Assumptions and Principles
 
 - **A role class defines a role "type"** (see The Roles, below). Role classes should not be hierarchical or related by inheritance. Each role class should define the permissions it will convey when asserted through an instance.
-- **A role instance is a "role assertion"**: it associates a role type (the class, which carries an RDF type) with an "agent" and a ["scope"](#Scopes) that defines the object(s) to which the assertion applies.
+- **A role instance is a "role assertion"**: it associates a role type (the class, which carries an RDF type) with an "agent" and a ["scope"](#scopes) that defines the object(s) to which the assertion applies.
 - **A user has a set of agents**: a Person agent (foaf:Person) representing the user as an individual, plus a set of Group agents (foaf:Group) representing the groups of which the user is a member.
 
 ## The Roles

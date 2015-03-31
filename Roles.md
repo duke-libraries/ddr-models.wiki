@@ -28,9 +28,9 @@ An **agent** is a entity (person or group) to whom a role (assertion) is "grante
 
 ## Roles
 
-Roles are intended to reflect concepts of repository usage by humans.  Thus the rights shown below are defined in terms of what an agent granted that role should expect to be able to do (within scope).
+Roles are intended to reflect concepts of repository usage by humans.  Thus the rights shown below are defined in terms of what an agent granted that role should expect to be able to do (within scope). See [permissions](#permissions) for more detail.
 
-| Role | Rights (non-normative) |
+| Role | Rights |
 |------|--------|
 | Viewer | Can read metadata and download derivative files |
 | Downloader | Includes Viewer rights, plus can download the original file ("content" datastream) of a Component, Target or Attachment |
@@ -49,6 +49,8 @@ Roles are intended to reflect concepts of repository usage by humans.  Thus the 
 
 At the level of the application at which access control is enforced, roles must be translated into data that can be used to answer the question: Can user X take action Y on object Z?  This data consists of permissions which are calculated based on role assignments.
 
+**Permission Definitions**
+
 | Permission | Rights |
 |------------|--------|
 | read | Can view descriptive metadata and download derivative files |
@@ -58,6 +60,8 @@ At the level of the application at which access control is enforced, roles must 
 | replace | Can replace original file(s) |
 | arrange | Can change structural metadata (e.g., ordering of resources) |
 | grant | Can grant and revoke roles |
+
+**Mapping of Roles to Permissions**
 
 | Role | Permissions |
 |------|--------|

@@ -49,15 +49,25 @@ Roles are intended to reflect concepts of repository usage by humans.  Thus the 
 
 At the level of the application at which access control is enforced, roles must be translated into data that can be used to answer the question: Can user X take action Y on object Z?  This data consists of permissions which are calculated based on role assignments.
 
+| Permission | Rights |
+-----------------------
+| read | Can view descriptive metadata and download derivative files |
+| download | Can download original file(s) |
+| add_children | Can create/ingest "child" resources (e.g., Items in a Collection) |
+| edit | Can edit descriptive metadata |
+| replace | Can replace original file(s) |
+| arrange | Can change structural metadata (e.g., ordering of resources) |
+| grant | Can grant and revoke roles |
+
 | Role | Permissions |
 |------|--------|
 | Viewer | read |
-| Downloader | download (+ read) |
-| Contributor | add_children (+ read) |
-| Metadata Editor | edit (+ read) |
-| Editor | upload, arrange (+ read, download, add_children, edit) |
-| Curator | grant (+ read, download, add_children, edit, upload, arrange) |
-| Owner | - (+ grant, read, download, add_children, edit, upload, arrange) |
+| Downloader | read, download |
+| Contributor | read, add_children |
+| Metadata Editor | read, edit |
+| Editor | read, download, add_children, edit, replace, arrange |
+| Curator | read, download, add_children, edit, replace, arrange, grant |
+| Owner | read, download, add_children, edit, replace, arrange, grant |
 
 ### How Effective Permissions Are Calculated
 

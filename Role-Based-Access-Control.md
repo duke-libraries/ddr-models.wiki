@@ -7,7 +7,7 @@ Furthermore, creating a separation between roles (granted to users and groups) a
 ## Terms
 
 A **[role class](#roles)** defines a role "type"
-- Role classes should not be hierarchical or related by inheritance. 
+- Role classes are not hierarchical or related by inheritance (each descends from an abstract base class). 
 - Each role class defines the [permissions](#permissions) it will convey when asserted through an instance. 
 
 A **role instance** is a role "assertion"

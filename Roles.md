@@ -14,16 +14,16 @@ A **[role class](#roles)** defines a role "type"
 
 A **role instance** is a role "assertion"
 - An association of a role instance with an object asserts that an "agent" (i.e., a person or group) "has" that type of role on the object within a "scope" that defines the application of the assertion, i.e., its translation into [permissions](#permissions).
-- A role is "granted" when an association is made between a role instance and a repository object.
-- A role is "revoked" when as association between a role instance and a repository object is removed (deleted).
+- A **role is "granted"** when an association is made between a role instance and a repository object.
+- A **role is "revoked"** when as association between a role instance and a repository object is removed (deleted).
 
 The **scope** of a role assertion defines the object(s) to which its privileges applies.
 - In **resource scope**, the role applies to the object on which it is defined. *This is default scope when a role is granted.*  
 - In **policy scope** the role applies to the objects *governed by* (via a policy relationship) the object on which it is defined.  In the Hydra context, policy scope makes sense only on AdminPolicy objects or other administrative objects that enforce control over other objects.
 
 An **agent** is a entity (person or group) to whom a role (assertion) is "granted".
-- A Person agent (foaf:Person) represents an individual user of the system.
-- A Group agent (foaf:Group) represents a set of (zero or more) users.
+- A **Person** agent (foaf:Person) represents an individual user of the system.
+- A **Group** agent (foaf:Group) represents a set of (zero or more) users.
 - A user is represented by one Person agent and one or more Group agents (everyone is a member of the "public" group).
 
 ## Roles

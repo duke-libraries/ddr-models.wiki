@@ -50,7 +50,7 @@ Roles are intended to reflect concepts of repository usage by humans.  Thus the 
 At the level of the application at which access control is enforced, roles must be translated into data that can be used to answer the question: Can user X take action Y on object Z?  This data consists of permissions which are calculated based on role assignments.
 
 | Permission | Rights |
------------------------
+|------------|--------|
 | read | Can view descriptive metadata and download derivative files |
 | download | Can download original file(s) |
 | add_children | Can create/ingest "child" resources (e.g., Items in a Collection) |

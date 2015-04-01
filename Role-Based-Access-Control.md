@@ -36,7 +36,6 @@ Roles are intended to reflect concepts of repository usage by humans.  Thus the 
 | Metadata Editor | Includes Viewer rights, plus can edit descriptive metadata |
 | Editor | Includes Contributor, Metadata Editor and Downloader rights, plus can edit content and structural metadata |
 | Curator | Includes Editor rights, plus can set access controls (roles) |
-| Owner | Includes Curator rights |
 
 **Notes**
 
@@ -69,7 +68,6 @@ At the level of the application at which access control is enforced, roles must 
 | Metadata Editor | read, edit |
 | Editor | read, download, add_children, edit, replace, arrange |
 | Curator | read, download, add_children, edit, replace, arrange, grant |
-| Owner | read, download, add_children, edit, replace, arrange, grant |
 
 ### How Effective Permissions Are Calculated
 

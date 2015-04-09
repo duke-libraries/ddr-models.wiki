@@ -6,3 +6,4 @@ See also https://github.com/duke-libraries/ddr-models/releases.
 - `Ddr::Auth::GroupService` and `Ddr::Auth::RemoteGroupService` have been removed.  Use `Ddr::Auth::Groups.all` in place of `Ddr::Auth::RemoteGroupService#repository_groups` and `Ddr::Auth::Groups.new(user, env)` in place of the service constructors.
 - Set env vars `LDAP_HOST` and `LDAP_BASE` in production.
 - `Ddr::Auth` readers `everyone_group` and `authenticated_users_group` are deprecated and the writers have been removed.  Use `Ddr::Auth::Groups::Public` and `Ddr::Auth::Groups::Registered`.
+- VIPS is required for multires image derivative generation.  See http://www.vips.ecs.soton.ac.uk/index.php?title=Build_on_OS_X for OSX installation info.

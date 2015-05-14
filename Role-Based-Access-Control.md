@@ -1,6 +1,6 @@
 Hydra permissions, which are essentially read/write, seem to follow a file-system paradigm.  Digital objects, however, are not monads like files, but are fundamentally composite assets.  Also, file system permissions are easy and efficient to change at scale; digital repository objects (at least as we know them in Fedora/Hydra) are not.
 
-However, even if efficiency were not an issue, "permissions" do not really reflect how a repository user (i.e., staff member) interacts with the system -- which is to say -- in a "role".  For example, as "curator", "contributor", etc.
+However, even if efficiency were not an issue, "permissions" do not really reflect how a repository user interacts with the system -- which is to say -- in a "role".  For example, as "curator", "contributor", etc.
 
 Furthermore, creating a separation between roles (granted to users and groups) and permissions or privileges (conveyed by those roles) allows for changes in *policy* to occur without changing repository *data*, which seems like a good thing in general.
 

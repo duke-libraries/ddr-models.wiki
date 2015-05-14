@@ -6,40 +6,42 @@ Furthermore, creating a separation between roles (granted to users and groups) a
 
 ## Terms
 
-A **[role class](#roles)** defines a role "type"
-- Role classes are not hierarchical or related by inheritance (each descends from an abstract base class). 
-- Each role class defines the [permissions](#permissions) it will convey when asserted through an instance. 
+A **role type** defines a categorical role -- e.g., Curator, Editor, Viewer.
+- A role type is an instance of the `RoleType` class.
+- Role types are independent (not hierarchical or related by some kind of inheritance). 
+- Each role type defines the [permissions](#permissions) it will convey when asserted through a role assignment. 
 
-A **role instance** is a role "assertion"
-- An association of a role instance with an object asserts that an "agent" (i.e., a person or group) "has" that type of role on the object within a "scope" that defines the application of the assertion, i.e., its translation into [permissions](#permissions).
-- A **role is "granted"** when an association is made between a role instance and a repository object.
-- A **role is "revoked"** when as association between a role instance and a repository object is removed (deleted).
+A **role** expresses a role assertion
+- A role is an instance of the `Role` class, having `role_type`, `agent`, and `scope` attributes.
+- The association of a role with an object asserts that an *agent* (i.e., a person or group) "has" that *type* of role on the object within a *scope* that defines the application of the assertion, i.e., its translation into [permissions](#permissions).
+- A **role is "granted"** when an association is made between a role and a repository object.
+- A **role is "revoked"** when as association between a role and a repository object is removed (deleted).
 
-The **scope** of a role assertion defines the object(s) to which its privileges applies.
-- In **resource scope**, the role applies to the object on which it is defined. *This is default scope when a role is granted.*  
-- In **policy scope** the role applies to the objects *governed by* (via a policy relationship) the object on which it is defined.  In the Hydra context, policy scope makes sense only on AdminPolicy objects or other administrative objects that enforce control over other objects.
+The **scope** of a role assertion defines the object(s) to which its privileges apply.
+- In **resource scope**, the role applies directly to the object which it is associated. *This is the default scope when a role is granted.*  
+- In **policy scope** the role applies indirectly to the objects *governed by* (via a policy relationship) the object with which the role is associated.  In the Hydra context, policy scope makes sense only on AdminPolicy objects or other administrative objects that enforce control over other objects.
 
-An **agent** is a entity (person or group) to whom a role (assertion) is "granted".
+An **agent** is a entity (person or group) to whom a role is "granted".
 - A **Person** agent (foaf:Person) represents an individual user of the system.
 - A **Group** agent (foaf:Group) represents a set of (zero or more) users.
 - A user is represented by one Person agent and one or more Group agents (everyone is a member of the "public" group).
 
-## Roles
+## Role Types
 
-Roles are intended to reflect concepts of repository usage by humans.  Thus the rights shown below are defined in terms of what an agent granted that role should expect to be able to do (within scope). See [permissions](#permissions) for more detail.
+Role types are intended to reflect concepts of repository usage by humans.  Therefore the rights shown below are defined in terms of what an agent granted a role of that type should expect to be able to do (within scope). See [permissions](#permissions) for more detail.
 
 | Role | Rights |
 |------|--------|
-| Viewer | Can read metadata and download derivative files |
+| Viewer | Can read metadata and download metadata and derivative files |
 | Downloader | Includes Viewer rights, plus can download the original file ("content" datastream) of a Component, Target or Attachment |
 | Contributor | Includes Viewer rights, plus can add "subsidiary" objects (e.g, an Item is subsidiary to a Collection, a Component is subsidiary to an Item, etc.) |
-| Metadata Editor | Includes Viewer rights, plus can edit descriptive metadata |
+| MetadataEditor | Includes Viewer rights, plus can edit descriptive metadata |
 | Editor | Includes Contributor, Metadata Editor and Downloader rights, plus can edit content and structural metadata |
 | Curator | Includes Editor rights, plus can set access controls (roles) |
 
 **Notes**
 
-- The **Curator** role is granted to a Collection creator.  The privilege to create a Collection is not controlled by a role, but by membership in a special group.
+- The **Curator** role is granted to a Collection creator.  In the DDR, the privilege to create a Collection is not controlled by role, but by membership in a special group.
 - The **Editor** role is granted to an object creator, excepting Collection objects (above).
 
 ## Permissions
@@ -65,7 +67,7 @@ At the level of the application at which access control is enforced, roles must 
 | Viewer | read |
 | Downloader | read, download |
 | Contributor | read, add_children |
-| Metadata Editor | read, edit |
+| Metadata Editor | read, download, edit |
 | Editor | read, download, add_children, edit, replace, arrange |
 | Curator | read, download, add_children, edit, replace, arrange, grant |
 

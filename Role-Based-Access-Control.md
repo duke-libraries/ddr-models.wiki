@@ -41,14 +41,14 @@ Role types are intended to reflect concepts of repository usage by humans.  Ther
 
 ## Initial Roles on New Objects
 
-Collection
+**Collection**
 
-The **Curator** role is granted in both *policy and resource scopes* to the Collection creator.  In the DDR, the privilege to create a Collection is not controlled by role, but by membership in a special group.
+The *Curator* role is granted in both *policy and resource scopes* to the Collection creator.  In the DDR, the privilege to create a Collection is not controlled by role, but by membership in a special group.
 
-Item, Component, Attachment, Target
+**Item, Component, Attachment, Target**
 
-- The **Editor** role is granted in *resource scope* to the object creator.
-- If the object is *not governed by a policy*, then it should *copy* the roles granted to the "parent" object.
+- The *Editor* role is granted in *resource scope* to the object creator.
+- If the object is *not governed by a policy*, then it should *copy* the roles granted to the "parent" object in *resource scope*.
 
 ## Permissions
 

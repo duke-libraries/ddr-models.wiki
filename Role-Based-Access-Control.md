@@ -39,10 +39,16 @@ Role types are intended to reflect concepts of repository usage by humans.  Ther
 | Editor | Includes Contributor, Metadata Editor and Downloader rights, plus can edit content and structural metadata |
 | Curator | Includes Editor rights, plus can set access controls (roles) |
 
-**Notes**
+## Initial Roles on New Objects
 
-- The **Curator** role is granted in both policy and resource scopes to a Collection creator.  In the DDR, the privilege to create a Collection is not controlled by role, but by membership in a special group.
-- The **Editor** role is granted in resource scope to an object creator, excepting Collection objects (above).
+Collection
+
+The **Curator** role is granted in both *policy and resource scopes* to the Collection creator.  In the DDR, the privilege to create a Collection is not controlled by role, but by membership in a special group.
+
+Item, Component, Attachment, Target
+
+- The **Editor** role is granted in *resource scope* to the object creator.
+- If the object is *not governed by a policy*, then it should *copy* the roles granted to the "parent" object.
 
 ## Permissions
 

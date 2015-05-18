@@ -41,8 +41,8 @@ Role types are intended to reflect concepts of repository usage by humans.  Ther
 
 **Notes**
 
-- The **Curator** role is granted to a Collection creator.  In the DDR, the privilege to create a Collection is not controlled by role, but by membership in a special group.
-- The **Editor** role is granted to an object creator, excepting Collection objects (above).
+- The **Curator** role is granted in both policy and resource scopes to a Collection creator.  In the DDR, the privilege to create a Collection is not controlled by role, but by membership in a special group.
+- The **Editor** role is granted in resource scope to an object creator, excepting Collection objects (above).
 
 ## Permissions
 

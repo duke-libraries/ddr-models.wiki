@@ -1,4 +1,37 @@
 # Vica
+```xml
+<fileSec>
+  <fileGrp ID="duke_5">
+    <file ID="duke_5_content" USE="Master">
+      <FLocat LOCTYPE="URN" xlink:href="info:fedora/duke:5/content" />
+    </file>
+    <file ID="duke_5_multiresimage" USE="Multires Derivative">
+      <FLocat LOCTYPE="URN" xlink:href="info:fedora/duke:5/multiresImage" />
+    </file>
+    <file ID="duke_5_thumbnail" USE="Thumbnail">
+      <FLocat LOCTYPE="URN" xlink:href="info:fedora/duke:5/thumbnail" />
+    </file>
+  </fileGrp>
+  <fileGrp ID="duke_6">
+    <file ID="duke_6_content" USE="Master">
+      <FLocat LOCTYPE="URN" xlink:href="info:fedora/duke:6/content" />
+    </file>
+    <file ID="duke_6_multiresimage" USE="Multires Derivative">
+      <FLocat LOCTYPE="URN" xlink:href="info:fedora/duke:6/multiresImage" />
+    </file>
+    <file ID="duke_6_thumbnail" USE="Thumbnail">
+      <FLocat LOCTYPE="URN" xlink:href="info:fedora/duke:6/thumbnail" />
+    </file>
+  </fileGrp>
+</fileSec>
+<structMap>
+
+</structMap>
+```
+
+
+
+
 ## FileGrp
 ### Option A
 Grouped by format and resolution (examples in METS Primer show this way)

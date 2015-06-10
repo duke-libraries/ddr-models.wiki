@@ -64,3 +64,6 @@ Grouped by component (Tripod2 METS does it this way)
   ...
 </fileSec>
 ```
+### Options for xlink:href
+- PID/datastream; e.g., `duke:1/content`, `duke:1/multiresImage`, `duke:1/thumbnail`.  This is what we used in the earlier `contentMetadata` work.
+- dsLocation (probably only makes sense for external datastreams); e.g., `file:/srv/repo_deriv/multires_image_dev/7/5/84/75843886-8655-45ed-8a39-2f06f469e8af/kwlph010010020.ptif`

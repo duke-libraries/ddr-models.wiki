@@ -1,42 +1,42 @@
 # Vica
 ```xml
 <mets>
-<fileSec>
-  <fileGrp>
-    <file ID="duke_5_content" USE="Master">
-      <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/content" />
-    </file>
-    <file ID="duke_5_multiresimage" USE="Multires Derivative">
-      <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/multiresImage" />
-    </file>
-    <file ID="duke_5_thumbnail" USE="Thumbnail">
-      <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/thumbnail" />
-    </file>
-  </fileGrp>
-  <fileGrp>
-    <file ID="duke_6_content" USE="Master">
-      <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6/content" OTHERLOCTYPE="local" />
-    </file>
-    <file ID="duke_6_multiresimage" USE="Multires Derivative">
-      <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6/multiresImage" />
-    </file>
-    <file ID="duke_6_thumbnail" USE="Thumbnail">
-      <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6/thumbnail" />
-    </file>
-  </fileGrp>
-</fileSec>
-<structMap>
-  <div ORDER="1">
-    <fptr FILEID="duke_5_content" />
-    <fptr FILEID="duke_5_multiresimage" />
-    <fptr FILEID="duke_5_thumbnail" />
-  </div>
-  <div ORDER="2">
-    <fptr FILEID="duke_6_content" />
-    <fptr FILEID="duke_6_multiresimage" />
-    <fptr FILEID="duke_6_thumbnail" />    
-  </div>
-</structMap>
+  <fileSec>
+    <fileGrp>
+      <file ID="duke_5_content" USE="Master">
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/content" />
+      </file>
+      <file ID="duke_5_multiresimage" USE="Multires Derivative">
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/multiresImage" />
+      </file>
+      <file ID="duke_5_thumbnail" USE="Thumbnail">
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/thumbnail" />
+      </file>
+    </fileGrp>
+    <fileGrp>
+      <file ID="duke_6_content" USE="Master">
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6/content" OTHERLOCTYPE="local" />
+      </file>
+      <file ID="duke_6_multiresimage" USE="Multires Derivative">
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6/multiresImage" />
+      </file>
+      <file ID="duke_6_thumbnail" USE="Thumbnail">
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6/thumbnail" />
+      </file>
+    </fileGrp>
+  </fileSec>
+  <structMap>
+    <div ORDER="1">
+      <fptr FILEID="duke_5_content" />
+      <fptr FILEID="duke_5_multiresimage" />
+      <fptr FILEID="duke_5_thumbnail" />
+    </div>
+    <div ORDER="2">
+      <fptr FILEID="duke_6_content" />
+      <fptr FILEID="duke_6_multiresimage" />
+      <fptr FILEID="duke_6_thumbnail" />    
+    </div>
+  </structMap>
 </mets>
 ```
 

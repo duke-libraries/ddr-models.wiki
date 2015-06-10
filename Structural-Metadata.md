@@ -1,7 +1,7 @@
 # Vica
 ```xml
 <fileSec>
-  <fileGrp ID="duke_5">
+  <fileGrp>
     <file ID="duke_5_content" USE="Master">
       <FLocat LOCTYPE="URN" xlink:href="info:fedora/duke:5/content" />
     </file>
@@ -12,7 +12,7 @@
       <FLocat LOCTYPE="URN" xlink:href="info:fedora/duke:5/thumbnail" />
     </file>
   </fileGrp>
-  <fileGrp ID="duke_6">
+  <fileGrp>
     <file ID="duke_6_content" USE="Master">
       <FLocat LOCTYPE="URN" xlink:href="info:fedora/duke:6/content" />
     </file>
@@ -25,7 +25,16 @@
   </fileGrp>
 </fileSec>
 <structMap>
-
+  <div ORDER="1">
+    <fptr FILEID="duke_5_content" />
+    <fptr FILEID="duke_5_multiresimage" />
+    <fptr FILEID="duke_5_thumbnail" />
+  </div>
+  <div ORDER="2">
+    <fptr FILEID="duke_6_content" />
+    <fptr FILEID="duke_6_multiresimage" />
+    <fptr FILEID="duke_6_thumbnail" />    
+  </div>
 </structMap>
 ```
 

@@ -1,5 +1,6 @@
 # Vica
 ```xml
+<mets>
 <fileSec>
   <fileGrp>
     <file ID="duke_5_content" USE="Master">
@@ -36,6 +37,7 @@
     <fptr FILEID="duke_6_thumbnail" />    
   </div>
 </structMap>
+</mets>
 ```
 
 

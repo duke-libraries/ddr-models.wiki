@@ -4,13 +4,13 @@
   <fileSec>
     <fileGrp>
       <file ID="duke_5_content" USE="Master">
-        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/content" />
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/content" OTHERLOCTYPE="local" />
       </file>
       <file ID="duke_5_multiresimage" USE="Multires Derivative">
-        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/multiresImage" />
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/multiresImage" OTHERLOCTYPE="local" />
       </file>
       <file ID="duke_5_thumbnail" USE="Thumbnail">
-        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/thumbnail" />
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5/thumbnail" OTHERLOCTYPE="local" />
       </file>
     </fileGrp>
     <fileGrp>
@@ -18,10 +18,10 @@
         <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6/content" OTHERLOCTYPE="local" />
       </file>
       <file ID="duke_6_multiresimage" USE="Multires Derivative">
-        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6/multiresImage" />
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6/multiresImage" OTHERLOCTYPE="local" />
       </file>
       <file ID="duke_6_thumbnail" USE="Thumbnail">
-        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6/thumbnail" />
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6/thumbnail" OTHERLOCTYPE="local" />
       </file>
     </fileGrp>
   </fileSec>

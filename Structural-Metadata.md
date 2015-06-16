@@ -39,7 +39,28 @@
   </structMap>
 </mets>
 ```
-
+```xml
+<mets>
+  <fileSec>
+    <fileGrp USE="Component">
+      <file ID="duke_5">
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5" OTHERLOCTYPE="local" />
+      </file>
+      <file ID="duke_6">
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6" OTHERLOCTYPE="local" />
+      </file>
+    </fileGrp>
+  </fileSec>
+  <structMap TYPE="default">
+    <div ORDER="1">
+      <fptr FILEID="duke_5" />
+    </div>
+    <div ORDER="2">
+      <fptr FILEID="duke_6" />
+    </div>
+  </structMap>
+</mets>
+```
 
 
 

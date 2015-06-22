@@ -1,4 +1,31 @@
-# Vica
+# Structural Metadata
+## Implementation
+```xml
+<mets>
+  <fileSec>
+    <fileGrp USE="Component">
+      <file ID="duke_5">
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5" OTHERLOCTYPE="local" />
+      </file>
+      <file ID="duke_6">
+        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6" OTHERLOCTYPE="local" />
+      </file>
+    </fileGrp>
+  </fileSec>
+  <structMap TYPE="default">
+    <div ORDER="1">
+      <fptr FILEID="duke_5" />
+    </div>
+    <div ORDER="2">
+      <fptr FILEID="duke_6" />
+    </div>
+  </structMap>
+</mets>
+```
+
+## Alternative Implementation
+Considered but not chosen.  Unnecessarily complex.  Also, encodes knowledge (e.g., the names of datastreams) for which the structural metadata should not be responsible.  Responsibility for content and derivative access resides with the object models.
+
 ```xml
 <mets>
   <fileSec>
@@ -39,30 +66,6 @@
   </structMap>
 </mets>
 ```
-```xml
-<mets>
-  <fileSec>
-    <fileGrp USE="Component">
-      <file ID="duke_5">
-        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:5" OTHERLOCTYPE="local" />
-      </file>
-      <file ID="duke_6">
-        <FLocat LOCTYPE="OTHER" xlink:href="info:fedora/duke:6" OTHERLOCTYPE="local" />
-      </file>
-    </fileGrp>
-  </fileSec>
-  <structMap TYPE="default">
-    <div ORDER="1">
-      <fptr FILEID="duke_5" />
-    </div>
-    <div ORDER="2">
-      <fptr FILEID="duke_6" />
-    </div>
-  </structMap>
-</mets>
-```
-
-
 
 ## FileGrp
 ### Option A

@@ -1,4 +1,3 @@
-# Structural Metadata
 ## Implementation
 ```xml
 <mets>

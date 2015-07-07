@@ -86,15 +86,22 @@ Consider:
 
 Then:
 
-User U's effective permissions on object O are:
+User U's effective permissions on object O are (logically):
 
 ```
-Permissions for roles granted to P on O in resource scope +
-Permissions for roles granted to G1 on O in resource scope +
-Permissions for roles granted to G2 on O in resource scope +
-Permissions for roles granted to G3 on O in resource scope +
-Permissions for roles granted to P on A in policy scope +
-Permissions for roles granted to G1 on A in policy scope +
-Permissions for roles granted to G2 on A in policy scope +
+Permissions for roles granted to P on O in resource scope 
+OR
+Permissions for roles granted to G1 on O in resource scope 
+OR
+Permissions for roles granted to G2 on O in resource scope 
+OR
+Permissions for roles granted to G3 on O in resource scope 
+OR
+Permissions for roles granted to P on A in policy scope 
+OR
+Permissions for roles granted to G1 on A in policy scope 
+OR
+Permissions for roles granted to G2 on A in policy scope 
+OR
 Permissions for roles granted to G3 on A in policy scope
 ```

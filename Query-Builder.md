@@ -1,0 +1,1 @@
+`Ddr::Models::QueryBuilder` is a class for generating query objects of the type `Ddr::Index::Query`.

@@ -1,5 +1,12 @@
 ### Domain Model
 
+```
+DescriptiveMetadata
+AdministrativeMetadata
+StructuralMetadata
+TechnicalMetadata
+```
+
 --------------
 | Collection |
 --------------

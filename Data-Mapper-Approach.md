@@ -1,3 +1,5 @@
+### Domain Model
+
 --------------
 | Collection |
 --------------
@@ -6,6 +8,8 @@
 | items |
 | attachments |
 | thumbnail |
+
+### Mapper
 
 CollectionMapper
 ```

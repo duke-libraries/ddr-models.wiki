@@ -8,9 +8,10 @@
 | thumbnail |
 
 CollectionMapper
-
+```
 desc_md -> property / predicate mapping
 admin_md -> property / predicate mapping
 items -> relation
 attachments -> relation
 thumbnail -> file
+```

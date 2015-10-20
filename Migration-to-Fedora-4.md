@@ -1,3 +1,1 @@
-adminMetadata datastream
-
-`access_role` property -> `accessRoles` datastream, `roles` property
+`adminMetadata.access_role` property -> `accessRoles.roles` property

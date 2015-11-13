@@ -1,1 +1,19 @@
 `Ddr::Models::QueryBuilder` is a class for generating query objects of the type `Ddr::Index::Query`.
+
+## Examples
+
+```ruby
+query = Ddr::Index::QueryBuilder.build do |builder|
+  builder
+    .filter(Ddr::Index::Filters::HAS_CONTENT)
+    .absent(Ddr::Index::Fields::TECHMD_FITS_VERSION)
+    .fields("id")
+    .desc(Ddr::Index::Fields::OBJECT_CREATE_DATE)
+    .limit(10)
+end
+
+query.pids.each do |pid|
+  puts pid
+  Resque.enqueue(Ddr::Jobs::FitsFileCharacterization, pid)
+end
+```

@@ -17,3 +17,9 @@ query.pids.each do |pid|
   Resque.enqueue(Ddr::Jobs::FitsFileCharacterization, pid)
 end
 ```
+
+```ruby
+query = Ddr::Index::Query.new do
+  is_member_of_collection "duke:1"
+end
+```

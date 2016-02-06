@@ -1,3 +1,5 @@
+*A generic container of 0-n objects related to 1 object*
+
 Item, Collection
 
     has_many :related_sets # Sets

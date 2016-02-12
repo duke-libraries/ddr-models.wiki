@@ -1,5 +1,7 @@
-Recommendation
+### Recommendation
 
 Create a version on every change at the object level.  
+
+### Explanation
 
 This strategy differs from F3 versioning in important ways.  In F3, objects don’t really have versions as such; only datastreams (files) do.  It is possible, however, to effectively retrieve the state of an object (and all its datastreams) as of a particular date time. But it’s also possible to revert to a previous version of a datastream independently of other datastreams.  In our proposal for F4, files (analogous to F3 datastreams) would not technically have their own versions, so reverting to the previous state of a file would be possible only by reverting to a previous version of the object to which it’s attached. This could mean also reverting other aspects, e.g., metadata, of the object if there had been changes in the interim between the desired and current versions.  Now, exactly how reversion happens remains to be worked out; perhaps we don’t necessarily revert an entire object, but simply use the revision history as a way to retrieve the desired content and replace the current content.  Hopefully these situations are rare, but given that preservation is a core service, we need to be prepared.

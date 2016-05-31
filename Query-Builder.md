@@ -23,3 +23,7 @@ query = Ddr::Index::Query.new do
   is_member_of_collection "duke:1"
 end
 ```
+
+```ruby
+qry = Ddr::Index::Query.new { where fcrepo3_pid: 'duke:85498' }
+```

@@ -27,3 +27,10 @@ end
 ```ruby
 qry = Ddr::Index::Query.new { where fcrepo3_pid: 'duke:85498' }
 ```
+
+```ruby
+qry = Ddr::Index::Query.new do
+  absent Ddr::Index::Fields::IS_GOVERNED_BY
+  fields 'id'
+end
+```

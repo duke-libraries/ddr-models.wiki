@@ -33,3 +33,9 @@ qry = Ddr::Index::Query.new do
   fields 'id'
 end
 ```
+
+```ruby
+qry = Ddr::Index::Query.new do
+  where is_external_target_for: collection_uri
+end
+```

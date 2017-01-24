@@ -1,4 +1,4 @@
-This documentation has moved to the Duke Digital Repository Public Documentation site: [Role Based Access Control](https://duldev.atlassian.net/wiki/display/DDRDOC/Role+Based+Access+Control).
+## This documentation has moved to the Duke Digital Repository Public Documentation site: [Role Based Access Control](https://duldev.atlassian.net/wiki/display/DDRDOC/Role+Based+Access+Control).
 
 Hydra permissions, which are essentially read/write, seem to follow a file-system paradigm.  Digital objects, however, are not monads like files, but are fundamentally composite assets.  Also, file system permissions are easy and efficient to change at scale; digital repository objects (at least as we know them in Fedora/Hydra) are not.
 

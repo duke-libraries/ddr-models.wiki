@@ -46,3 +46,9 @@ qry = Ddr::Index::Query.new do
 end
 ```
 
+```ruby
+qry = Ddr::Index::Query.new do
+  negative :active_fedora_model, 'Attachment'
+  negative :active_fedora_model, 'Target'
+end
+```
